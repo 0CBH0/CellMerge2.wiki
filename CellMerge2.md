@@ -23,7 +23,7 @@ CellMerge2是一个用于显微图像快速处理的中文开源工具
 * [区域计数](https://github.com/0CBH0/CellMerge2/wiki/区域计数)
     * [计数界面介绍](https://github.com/0CBH0/CellMerge2/wiki/区域计数#计数界面介绍)
     * [设置计数参数](https://github.com/0CBH0/CellMerge2/wiki/区域计数#设置计数参数)
-    * [导出计数结果](https://github.com/0CBH0/CellMerge2/wiki/区域计数#导出计数结果])
+    * [导出计数结果](https://github.com/0CBH0/CellMerge2/wiki/区域计数#导出计数结果)
 * [更多帮助](https://github.com/0CBH0/CellMerge2/wiki/更多帮助)
 
 
