@@ -1,0 +1,17 @@
+## 工具入门
+* [下载安装](https://github.com/0CBH0/CellMerge2/wiki/工具入门#下载安装)
+* [界面介绍](https://github.com/0CBH0/CellMerge2/wiki/工具入门#界面介绍)
+## 基础使用
+* [文件操作](https://github.com/0CBH0/CellMerge2/wiki/基础使用#文件操作)
+* [图像浏览](https://github.com/0CBH0/CellMerge2/wiki/基础使用#图像浏览)
+* [通道编辑](https://github.com/0CBH0/CellMerge2/wiki/基础使用#通道编辑)
+## 区域识别
+* [切换显示模式](https://github.com/0CBH0/CellMerge2/wiki/区域识别#切换显示模式)
+* [修改识别区域](https://github.com/0CBH0/CellMerge2/wiki/区域识别#修改识别区域)
+* [修改区域颜色](https://github.com/0CBH0/CellMerge2/wiki/区域识别#修改区域颜色)
+## 区域计数
+* [计数界面介绍](https://github.com/0CBH0/CellMerge2/wiki/区域计数#计数界面介绍)
+* [设置计数参数](https://github.com/0CBH0/CellMerge2/wiki/区域计数#设置计数参数)
+* [导出计数结果](https://github.com/0CBH0/CellMerge2/wiki/区域计数#导出计数结果)
+## 其他
+* [更多帮助](https://github.com/0CBH0/CellMerge2/wiki/更多帮助)
