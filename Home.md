@@ -29,4 +29,4 @@ CellMerge2是一个用于显微图像快速处理的中文开源工具
 * [更多帮助](https://github.com/0CBH0/CellMerge2/wiki/更多帮助)
 
 ## 更新历史
-- v1.8 初始版本
+- v1.9 初始版本
